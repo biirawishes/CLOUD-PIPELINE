@@ -5,19 +5,28 @@ import matplotlib.pyplot as plt
 import os
 
 # ==============================
-# DATABASE CONNECTION
+# DATABASE CONNECTION (FLAT STRUCTURE)
 # ==============================
-BASE_DIR = os.path.dirname(os.path.dirname(__file__))
+# Get the directory where dashboard.py is sitting
+current_dir = os.path.dirname(os.path.abspath(__file__))
 
-db_path = os.path.join(BASE_DIR, "patents.db")
+# Look for the DB in the exact same folder
+db_path = os.path.join(current_dir, "patents.db")
+
+# Page Config (Must be called before any other Streamlit commands)
+st.set_page_config(page_title="Patent Intelligence Dashboard", layout="wide")
+
+# Double check if it exists
+if not os.path.exists(db_path):
+    st.error(f"File not found: {db_path}")
+    st.info("Check your GitHub repository to ensure 'patents.db' was uploaded.")
+    st.stop()
 
 engine = create_engine(f"sqlite:///{db_path}")
 
 # ==============================
-# PAGE CONFIG
+# HEADER
 # ==============================
-st.set_page_config(page_title="Patent Intelligence Dashboard", layout="wide")
-
 st.title(" Global Patent Intelligence Dashboard")
 
 # ==============================
