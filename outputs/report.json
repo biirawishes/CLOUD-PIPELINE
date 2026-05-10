@@ -1,0 +1,93 @@
+{
+    "total_patents": 500000,
+    "top_inventors": [
+        {
+            "name": "Shunpei Yamazaki",
+            "total": 12
+        },
+        {
+            "name": "Kia Silverbrook",
+            "total": 10
+        },
+        {
+            "name": "Tao Luo",
+            "total": 9
+        },
+        {
+            "name": "Jing Sun",
+            "total": 8
+        },
+        {
+            "name": "Roderick A. Hyde",
+            "total": 7
+        },
+        {
+            "name": "Peter Russell-Clarke",
+            "total": 7
+        },
+        {
+            "name": "Duncan Robert Kerr",
+            "total": 7
+        },
+        {
+            "name": "Shan Liu",
+            "total": 6
+        },
+        {
+            "name": "Rico Z\u00f6rkend\u00f6rfer",
+            "total": 6
+        },
+        {
+            "name": "Lei Wang",
+            "total": 6
+        }
+    ],
+    "top_companies": [
+        {
+            "name": "SAMSUNG DISPLAY CO., LTD.",
+            "total": 1060
+        },
+        {
+            "name": "International Business Machines Corporation",
+            "total": 897
+        },
+        {
+            "name": "CANON KABUSHIKI KAISHA",
+            "total": 550
+        },
+        {
+            "name": "SONY GROUP CORPORATION",
+            "total": 364
+        },
+        {
+            "name": "Fujitsu Limited",
+            "total": 326
+        },
+        {
+            "name": "HITACHI, LTD.",
+            "total": 294
+        },
+        {
+            "name": "MITSUBISHI ELECTRIC CORPORATION",
+            "total": 287
+        },
+        {
+            "name": "Intel Corporation",
+            "total": 286
+        },
+        {
+            "name": "Kabushiki Kaisha Toshiba",
+            "total": 283
+        },
+        {
+            "name": "TOYOTA JIDOSHA KABUSHIKI KAISHA",
+            "total": 259
+        }
+    ],
+    "top_countries": [
+        {
+            "country": "Unknown",
+            "total": 50000
+        }
+    ]
+}

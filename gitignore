@@ -1,0 +1,16 @@
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Large raw datasets
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
